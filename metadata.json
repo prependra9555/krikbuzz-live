@@ -1,0 +1,6 @@
+{
+  "name": "Krikbuzz Live",
+  "description": "Real-time AI cricket match centre with live ball-by-ball simulator, WebSocket replay, over predictions, leaderboards, moderated fan chat, and grounded Gemini match insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
